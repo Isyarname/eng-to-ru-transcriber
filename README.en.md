@@ -19,6 +19,7 @@ Built for instant Cyrillic transcription of English names, usernames, brands, an
 
 - **Context-free:** The library does not perform Part-of-Speech (POS) tagging or syntactic analysis. For homographs with multiple pronunciations (like *read* or *use*), it will use the first dictionary entry.
 - **Not a translator:** It transcribes *sound*, not *meaning*.
+- **Not a full-featured text normalizer:** The library focuses strictly on transcribing English words into Cyrillic and does not expand numbers, dates, units of measurement, or abbreviations.
 
 ## Installation
 
