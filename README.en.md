@@ -34,8 +34,8 @@ pip install eng-to-ru-transcriber
 
 The library supports two transcription modes via the `style` parameter:
 
-- **`"default"`** — IPA-based phonetic transcription focused on accurate pronunciation (ideal for TTS and phonetic markup).
-- **`"yermolovich"`** — practical transcription grounded in orthography and traditional Russian rendering of proper names (following D. I. Yermolovich's rules).
+- **`"default"`** — IPA-based transcription focused on accurate pronunciation.
+- **`"yermolovich"`** — transcription grounded in orthography (following D. I. Yermolovich's rules).
 
 ```python
 from eng_to_ru_transcriber import Transcriber
