@@ -43,6 +43,27 @@ print(t.transcribe("Hello, URL!"))
 
 *Аббревиатуры (например, URL) автоматически распознаются и читаются по буквам.*
 
+### Стили транскрипции
+
+Библиотека поддерживает два режима работы через параметр `style`:
+
+- **`"default"`** (по умолчанию) — фонетическая транскрипция на основе IPA с ориентацией на точное звучание (подходит для TTS и разметки произношения).
+- **`"yermolovich"`** — практическая транскрипция с опорой на орфографию и традиции передачи имён собственных (по правилам Д. И. Ермоловича).
+
+```python
+from eng_to_ru_transcriber import Transcriber
+
+text = "Yesterday, my boy read an amazing book about history."
+
+t_default = Transcriber()
+print(t_default.transcribe(text))
+# → естэрдэй, май бой рэд эн эмэйзинг бук эбаут хистэри.
+
+t_yermolovich = Transcriber(style="yermolovich")
+print(t_yermolovich.transcribe(text))
+# → йестердей, май бой ред эн амейзинг бук абаут хистори.
+```
+
 ### Свой словарь
 
 ```python
